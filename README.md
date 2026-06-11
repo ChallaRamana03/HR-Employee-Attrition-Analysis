@@ -11,6 +11,33 @@ provide actionable insights that can help organizations improve employee retenti
 Employee attrition can increase recruitment costs, reduce productivity, and negatively impact business performance. 
 Management wanted to understand why employees leave the organization and identify employee groups that are at a higher risk of attrition.
 
+## Business Questions Answered
+
+### Excel Analysis
+
+1. What is the overall employee attrition rate?
+2. Which department has the highest employee attrition?
+3. Which job roles experience the highest turnover?
+4. Does overtime influence employee attrition?
+
+### SQL Analysis
+
+1. What is the overall attrition rate across the organization?
+2. Which departments contribute the highest share of employee turnover?
+3. Which job roles have the highest attrition?
+4. How does attrition vary between overtime and non-overtime employees?
+5. Which departments have the highest attrition rates?
+6. What are the top job roles with the highest employee attrition?
+
+### Power BI Dashboard
+
+1. How many employees are currently in the organization?
+2. How many employees have left the organization?
+3. What is the current attrition rate?
+4. Which departments and job roles are most affected by attrition?
+5. How does overtime impact employee turnover?
+6. How do attrition patterns change across employee segments using interactive filters?
+
 ## Tools Used
 
 - Excel
